@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- import font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Lista de Compras</title>
+  </head>
+  <body>
+    <header>
+      <div class="container-header">
+        <img
+          src="assets/images/icons/quickLIstIcon.svg"
+          alt="icone quick list"
+        />
+        <h1>quickList</h1>
+      </div>
+    </header>
+
+    <main>
+      <a href="#">&#60;- Voltar</a>
+      <h2>Compras da semana</h2>
+
+      <form>
+        <input
+          type="text"
+          name="item"
+          id="item"
+          placeholder="Adicione um novo item"
+        />
+        <button type="submit">Adicionar item</button>
+      </form>
+
+      <ul id="quickList">
+        <li class="card">
+          <input type="checkbox" name="buy-check" id="buy-check" />
+          <p>Pão de Forma</p>
+          <img
+            class="image-trash"
+            src="assets/images/icons/lixeira.svg"
+            alt="icone de lixeira"
+          />
+        </li>
+      </ul>
+
+      <ul>
+        <li class="card excluded isNotVisible">
+          <img
+            src="assets/images/icons/warning-circle-filled.svg"
+            alt="icone aviso exclusão"
+          />
+          <p>O item foi removido da lista</p>
+          <img id="close" src="assets/images/icons/delete-small.svg" alt="" />
+        </li>
+      </ul>
+    </main>
+
+    <footer>
+      <p>Feito por Renan Saravalli</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

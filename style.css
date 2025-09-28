@@ -1,0 +1,167 @@
+:root {
+    /* Background */
+    --background-primary: #F4F5FB;
+    --background-secondary: #FFFFFF;
+
+    /* Color */
+    --color-brand: #CA3884;
+    --color-brand-hover: #A52C6B;
+    --color-danger: #C93847;
+
+    /* Content */
+    --content-primary: #080B12;
+    --content-secondary: #374151;
+    --content-ternaty: #9CA3AF;
+    --always-white: #FFFFFF;
+
+    /* Border */
+    --border-primary: #D1D5DB;
+    --border-hover: #B9C2D0;
+
+    /* Font-family */
+    font-family: "Inter", sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--background-primary);
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 32px;
+    margin: 8px 0px 42px 0px;
+}
+
+main {
+    width: 100%;
+    max-width: 627px;
+    padding: 0px 32px;
+    flex: 1;
+}
+
+
+.container-header {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    padding: 25px 0px;
+}
+
+a {
+    color: var(--color-brand);
+    text-decoration: none;
+}
+
+
+form {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+#item {
+    padding: 12px 18px;
+    flex: 3;
+    border-radius: 12px;
+    background-color: var(--background-secondary);
+    border: 2px solid var(--border-primary);
+
+}
+
+#item::placeholder {
+    color: var(--content-ternaty);
+}
+
+form button {
+    background-color: var(--color-brand);
+    color: var(--always-white);
+    flex: 1;
+    font-weight: bold;
+    border-radius: 12px;
+    border: 0;
+    padding: 12px;
+    /* cursor: pointer; */
+}
+
+.card {
+    height: 49px;
+    margin: 12px 0px;
+    padding: 0px 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 12px;
+    background-color: var(--background-secondary);
+}
+
+.card p {
+    width: 200px;
+
+    word-break: break-all;
+
+
+}
+
+.excluded {
+    background-color: var(--color-danger);
+    color: var(--always-white);
+    font-weight: bold;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8 ease, transform 0.8 ease;
+}
+
+.excluded img {
+    color: var(--always-white);
+}
+
+#buy-check,
+button,
+p+img {
+    cursor: pointer;
+}
+
+.isNotVisible {
+    opacity: 0;
+    transform: translateY(0px);
+}
+
+.isVisible {
+    opacity: 1;
+    transform: translateY(50px);
+}
+
+li p {
+    flex: 2;
+}
+
+footer {
+    margin-bottom: 30px;
+}
+
+@media (max-width: 514px) {
+    form {
+        flex-direction: column;
+        justify-content: start;
+    }
+
+    form button {
+        height: 44px;
+    }
+
+    form input {
+        height: 44px;
+    }
+}
